@@ -11,3 +11,9 @@ Jialong Liu (2026-): Robot Manipulation
 Jiangdian Chen (2026-): Mobile Manipulation
 
 Jinhao Chen (2026-): Robot Locomotion
+
+Xueyao Fu (2026-): Visual Navigation
+
+Xianxu Li (2026-): Agentic Manipulation
+
+Tianqi Han (2026-): Autonomous Navigation

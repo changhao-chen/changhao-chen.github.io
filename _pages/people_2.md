@@ -9,3 +9,5 @@ Yufei Zhang (2026-): Visual-Language Action Model
 Zhaoyi Wang (2026-): End-to-end Navigation
 
 Yuexin Mu (2026-): Multisensory SLAM, Inertial Navigation
+
+Menglin Wu (2025-, co-supervised with Prof. Rui Cao): Visual Localization
